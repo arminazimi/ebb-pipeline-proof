@@ -16986,6 +16986,12 @@
         "importer": "dotnet-2",
         "checks": [
           {
+            "check": "source-reachable",
+            "result": "fail",
+            "at": "2026-12-21",
+            "tool": "review-trail@796ec4a4"
+          },
+          {
             "check": "schema",
             "result": "pass",
             "at": "2026-12-09",
@@ -17101,6 +17107,12 @@
         "method": "imported",
         "importer": "dotnet-2",
         "checks": [
+          {
+            "check": "source-reachable",
+            "result": "fail",
+            "at": "2026-12-21",
+            "tool": "review-trail@796ec4a4"
+          },
           {
             "check": "schema",
             "result": "pass",
@@ -68035,6 +68047,12 @@
         "method": "imported",
         "importer": "dotnet-2",
         "checks": [
+          {
+            "check": "source-reachable",
+            "result": "fail",
+            "at": "2026-12-21",
+            "tool": "review-trail@796ec4a4"
+          },
           {
             "check": "schema",
             "result": "pass",

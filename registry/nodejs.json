@@ -2258,9 +2258,9 @@
           },
           {
             "check": "date-on-source",
-            "result": "pass",
-            "at": "2026-12-11",
-            "tool": "review-trail@11a55673"
+            "result": "fail",
+            "at": "2026-12-21",
+            "tool": "review-trail@796ec4a4"
           },
           {
             "check": "schema",
