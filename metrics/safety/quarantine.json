@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "lastRun": 51061160387,
+  "lastRun": 51063261479,
   "events": [
     {
       "at": "2026-12-13T23:08:03.027Z",
@@ -163,10 +163,19 @@
       "reasons": [
         "publisher spike: kubernetes/feature-gate"
       ]
+    },
+    {
+      "at": "2026-12-22T19:07:55.505Z",
+      "run": "51063261479",
+      "event": "confirmed",
+      "hash": "e208c0986edf498ed6cc23d4656c2fbcf558a45668e0043b09da275d1eb5d531",
+      "reasons": [
+        "publisher spike: kubernetes/feature-gate"
+      ]
     }
   ],
   "pending": {
     "hash": "e208c0986edf498ed6cc23d4656c2fbcf558a45668e0043b09da275d1eb5d531",
-    "confirmed": false
+    "confirmed": true
   }
 }
