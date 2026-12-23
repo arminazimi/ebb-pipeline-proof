@@ -38,25 +38,25 @@ The initial merge gate replays the December snapshot against the registry after 
 
 <!-- accuracy-results:start -->
 
-Ebb bundled data 2026.12.04 · endoflife.date fetched 2026-12-05T00:06:21.327Z
+Ebb bundled data 2026.12.16 · endoflife.date fetched 2026-12-23T16:42:35.415Z
 
-- Compared **87** of **1701** rows across **34** mapped products.
-- Exact-day agreement was **81.6%** (71/87).
-- Agreement including coarser dates was **87.4%** (76/87).
-- [Download the raw benchmark JSON](https://raw.githubusercontent.com/velella-sh/ebb/main/metrics/accuracy/2026-12.json).
+- Compared **152** of **1779** rows across **34** mapped products.
+- Exact-day agreement was **87.5%** (133/152).
+- Agreement including coarser dates was **90.8%** (138/152).
+- [Download the raw benchmark JSON](https://raw.githubusercontent.com/velella-sh/ebb/main/metrics/accuracy/2026-12-23.json).
 
-- Reproduce this report with `node dist/tools/accuracy/compare.js metrics/accuracy/endoflife-2026-12.json metrics/accuracy/2026-12.json` and `node dist/tools/accuracy/page.js metrics/accuracy/2026-12.json`.
+- Reproduce this report with `node dist/tools/accuracy/compare.js metrics/accuracy/endoflife-2026-12-23.json metrics/accuracy/2026-12-23.json` and `node dist/tools/accuracy/page.js metrics/accuracy/2026-12-23.json`.
 
 ### Outcomes
 
 | Outcome | Rows |
 | --- | ---: |
-| Agree | 71 |
+| Agree | 133 |
 | Agree at coarser precision | 5 |
-| Differ | 11 |
-| Missing in Ebb | 298 |
-| Missing in endoflife.date | 3 |
-| Not comparable | 1313 |
+| Differ | 14 |
+| Missing in Ebb | 249 |
+| Missing in endoflife.date | 9 |
+| Not comparable | 1369 |
 
 ### Results by product
 
@@ -96,9 +96,9 @@ Ebb bundled data 2026.12.04 · endoflife.date fetched 2026-12-05T00:06:21.327Z
 
 | Date field | Agree | Agree at coarser precision | Differ | Missing in Ebb | Missing in endoflife.date | Not comparable |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| eol | 0 | 0 | 0 | 0 | 0 | 23 |
-| support | 0 | 0 | 0 | 0 | 0 | 23 |
-| extendedSupport | 0 | 0 | 0 | 0 | 0 | 23 |
+| eol | 0 | 0 | 0 | 0 | 0 | 24 |
+| support | 0 | 0 | 0 | 0 | 0 | 24 |
+| extendedSupport | 0 | 0 | 0 | 0 | 0 | 24 |
 
 #### couchbase-server
 
@@ -128,9 +128,9 @@ Ebb bundled data 2026.12.04 · endoflife.date fetched 2026-12-05T00:06:21.327Z
 
 | Date field | Agree | Agree at coarser precision | Differ | Missing in Ebb | Missing in endoflife.date | Not comparable |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| eol | 0 | 0 | 0 | 0 | 0 | 21 |
-| support | 0 | 0 | 0 | 0 | 0 | 21 |
-| extendedSupport | 0 | 0 | 0 | 0 | 0 | 21 |
+| eol | 0 | 0 | 0 | 0 | 0 | 23 |
+| support | 0 | 0 | 0 | 0 | 0 | 23 |
+| extendedSupport | 0 | 0 | 0 | 0 | 0 | 23 |
 
 #### elixir
 
@@ -160,9 +160,9 @@ Ebb bundled data 2026.12.04 · endoflife.date fetched 2026-12-05T00:06:21.327Z
 
 | Date field | Agree | Agree at coarser precision | Differ | Missing in Ebb | Missing in endoflife.date | Not comparable |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| eol | 8 | 0 | 0 | 14 | 0 | 0 |
-| support | 0 | 0 | 0 | 20 | 0 | 2 |
-| extendedSupport | 0 | 0 | 0 | 0 | 0 | 22 |
+| eol | 35 | 0 | 0 | 2 | 0 | 0 |
+| support | 0 | 0 | 0 | 21 | 0 | 16 |
+| extendedSupport | 0 | 0 | 0 | 0 | 0 | 37 |
 
 #### laravel
 
@@ -208,9 +208,9 @@ Ebb bundled data 2026.12.04 · endoflife.date fetched 2026-12-05T00:06:21.327Z
 
 | Date field | Agree | Agree at coarser precision | Differ | Missing in Ebb | Missing in endoflife.date | Not comparable |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| eol | 9 | 0 | 0 | 14 | 1 | 3 |
-| support | 0 | 0 | 0 | 23 | 0 | 4 |
-| extendedSupport | 0 | 0 | 0 | 0 | 0 | 27 |
+| eol | 22 | 0 | 1 | 0 | 4 | 3 |
+| support | 0 | 0 | 0 | 23 | 0 | 7 |
+| extendedSupport | 0 | 0 | 0 | 0 | 0 | 30 |
 
 #### php
 
@@ -232,7 +232,7 @@ Ebb bundled data 2026.12.04 · endoflife.date fetched 2026-12-05T00:06:21.327Z
 
 | Date field | Agree | Agree at coarser precision | Differ | Missing in Ebb | Missing in endoflife.date | Not comparable |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| eol | 6 | 0 | 0 | 24 | 0 | 3 |
+| eol | 30 | 0 | 0 | 0 | 0 | 3 |
 | support | 0 | 0 | 0 | 0 | 0 | 33 |
 | extendedSupport | 0 | 0 | 0 | 0 | 0 | 33 |
 
@@ -264,17 +264,17 @@ Ebb bundled data 2026.12.04 · endoflife.date fetched 2026-12-05T00:06:21.327Z
 
 | Date field | Agree | Agree at coarser precision | Differ | Missing in Ebb | Missing in endoflife.date | Not comparable |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| eol | 2 | 0 | 0 | 9 | 0 | 0 |
-| support | 2 | 0 | 0 | 9 | 0 | 0 |
+| eol | 1 | 0 | 1 | 9 | 0 | 0 |
+| support | 0 | 0 | 2 | 9 | 0 | 0 |
 | extendedSupport | 0 | 0 | 0 | 0 | 0 | 11 |
 
 #### react-native
 
 | Date field | Agree | Agree at coarser precision | Differ | Missing in Ebb | Missing in endoflife.date | Not comparable |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| eol | 0 | 0 | 0 | 0 | 0 | 29 |
-| support | 0 | 0 | 0 | 0 | 0 | 29 |
-| extendedSupport | 0 | 0 | 0 | 0 | 0 | 29 |
+| eol | 0 | 0 | 0 | 0 | 0 | 30 |
+| support | 0 | 0 | 0 | 0 | 0 | 30 |
+| extendedSupport | 0 | 0 | 0 | 0 | 0 | 30 |
 
 #### redis
 
@@ -288,7 +288,7 @@ Ebb bundled data 2026.12.04 · endoflife.date fetched 2026-12-05T00:06:21.327Z
 
 | Date field | Agree | Agree at coarser precision | Differ | Missing in Ebb | Missing in endoflife.date | Not comparable |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| eol | 7 | 0 | 3 | 6 | 1 | 0 |
+| eol | 8 | 0 | 2 | 6 | 1 | 0 |
 | support | 0 | 0 | 0 | 0 | 0 | 17 |
 | extendedSupport | 0 | 0 | 0 | 0 | 0 | 17 |
 
@@ -296,9 +296,9 @@ Ebb bundled data 2026.12.04 · endoflife.date fetched 2026-12-05T00:06:21.327Z
 
 | Date field | Agree | Agree at coarser precision | Differ | Missing in Ebb | Missing in endoflife.date | Not comparable |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| eol | 1 | 0 | 0 | 17 | 0 | 0 |
-| support | 0 | 0 | 0 | 0 | 0 | 18 |
-| extendedSupport | 7 | 0 | 8 | 3 | 0 | 0 |
+| eol | 1 | 0 | 0 | 17 | 3 | 0 |
+| support | 0 | 0 | 0 | 0 | 0 | 21 |
+| extendedSupport | 7 | 0 | 8 | 3 | 0 | 3 |
 
 #### terraform
 
@@ -328,15 +328,18 @@ Ebb bundled data 2026.12.04 · endoflife.date fetched 2026-12-05T00:06:21.327Z
 
 | Date field | Agree | Agree at coarser precision | Differ | Missing in Ebb | Missing in endoflife.date | Not comparable |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| eol | 0 | 0 | 0 | 0 | 0 | 6 |
-| support | 0 | 0 | 0 | 0 | 0 | 6 |
-| extendedSupport | 0 | 0 | 0 | 0 | 0 | 6 |
+| eol | 0 | 0 | 0 | 0 | 0 | 7 |
+| support | 0 | 0 | 0 | 0 | 0 | 7 |
+| extendedSupport | 0 | 0 | 0 | 0 | 0 | 7 |
 
 ### Disagreements
 
+- **nodejs 11, eol** — Ebb 2019-06-01, endoflife.date 2019-06-30. Awaiting vendor review. [vendor](https://nodejs.org/en/about/eol) · [vendor](https://nodejs.org/en/about/previous-releases)
+- **rails 8.0, eol** — Ebb 2026-11-07, endoflife.date 2027-01-31. Awaiting vendor review. [vendor](https://rubyonrails.org/maintenance)
+- **rails 8.0, support** — Ebb 2026-05-07, endoflife.date 2027-01-31. Awaiting vendor review. [vendor](https://rubyonrails.org/2025/10/29/new-rails-releases-and-end-of-support-announcement) · [vendor](https://rubyonrails.org/maintenance)
+- **rails 8.1, support** — Ebb 2026-10-10, endoflife.date 2027-07-01. Awaiting vendor review. [vendor](https://rubyonrails.org/2025/10/29/new-rails-releases-and-end-of-support-announcement) · [vendor](https://rubyonrails.org/maintenance)
 - **ruby 2.5, eol** — Ebb 2021-04-05, endoflife.date 2021-03-31. endoflife.date wrong. Ruby’s branch lifecycle lists the Ebb date in its EOL column, following the end-of-life announcement. [Decision source](https://www.ruby-lang.org/en/downloads/branches/) · [Archive](https://raw.githubusercontent.com/ruby/www.ruby-lang.org/c3364cff1483b42e2f7ca6c90576b7c554b74dff/_data/branches.yml). [vendor](https://www.ruby-lang.org/en/downloads/branches/)
 - **ruby 2.6, eol** — Ebb 2022-04-12, endoflife.date 2022-03-31. endoflife.date wrong. Ruby’s branch lifecycle lists the Ebb date in its EOL column, following the end-of-life announcement. [Decision source](https://www.ruby-lang.org/en/downloads/branches/) · [Archive](https://raw.githubusercontent.com/ruby/www.ruby-lang.org/c3364cff1483b42e2f7ca6c90576b7c554b74dff/_data/branches.yml). [vendor](https://www.ruby-lang.org/en/downloads/branches/)
-- **ruby 3.2, eol** — Ebb 2026-04-01, endoflife.date 2026-03-31. endoflife.date wrong. Ruby’s branch lifecycle lists the Ebb date in its EOL column, following the end-of-life announcement. [Decision source](https://www.ruby-lang.org/en/downloads/branches/) · [Archive](https://raw.githubusercontent.com/ruby/www.ruby-lang.org/c3364cff1483b42e2f7ca6c90576b7c554b74dff/_data/branches.yml). [vendor](https://www.ruby-lang.org/en/downloads/branches/)
 - **spring-boot 1.5, extendedSupport** — Ebb 2020-11-30, endoflife.date 2020-11-06. endoflife.date wrong. Spring’s generation API publishes the Ebb date as its commercial support end. [Decision source](https://api.spring.io/projects/spring-boot/generations/1.5.x) · [Archive](https://raw.githubusercontent.com/velella-sh/ebb/main/metrics/accuracy/evidence/spring-boot-1.5.json). [vendor](https://spring.io/projects/spring-boot#support) · [vendor](https://github.com/spring-projects/spring-boot/wiki/Supported-Versions)
 - **spring-boot 2.0, extendedSupport** — Ebb 2020-06-30, endoflife.date 2020-06-01. endoflife.date wrong. Spring’s generation API publishes the Ebb date as its commercial support end. [Decision source](https://api.spring.io/projects/spring-boot/generations/2.0.x) · [Archive](https://raw.githubusercontent.com/velella-sh/ebb/main/metrics/accuracy/evidence/spring-boot-2.0.json). [vendor](https://spring.io/projects/spring-boot#support) · [vendor](https://github.com/spring-projects/spring-boot/wiki/Supported-Versions)
 - **spring-boot 2.1, extendedSupport** — Ebb 2021-01-31, endoflife.date 2021-01-30. endoflife.date wrong. Spring’s generation API publishes the Ebb date as its commercial support end. [Decision source](https://api.spring.io/projects/spring-boot/generations/2.1.x) · [Archive](https://raw.githubusercontent.com/velella-sh/ebb/main/metrics/accuracy/evidence/spring-boot-2.1.json). [vendor](https://spring.io/projects/spring-boot#support) · [vendor](https://github.com/spring-projects/spring-boot/wiki/Supported-Versions)
