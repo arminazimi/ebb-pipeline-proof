@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "lastRun": 51784192214,
+  "lastRun": 51943059604,
   "events": [
     {
       "at": "2026-12-13T23:08:37.684Z",
@@ -253,10 +253,28 @@
       "reasons": [
         "publisher spike: library"
       ]
+    },
+    {
+      "at": "2026-12-26T14:57:09.287Z",
+      "run": "51943059604",
+      "event": "dropped",
+      "hash": "398caf83404d5e0e58955ffdb2185d48cadb6bc75e9e4d0011e71d15773acb95",
+      "reasons": [
+        "publisher spike: library"
+      ]
+    },
+    {
+      "at": "2026-12-26T14:57:09.287Z",
+      "run": "51943059604",
+      "event": "held",
+      "hash": "398caf83404d5e0e58955ffdb2185d48cadb6bc75e9e4d0011e71d15773acb95",
+      "reasons": [
+        "publisher spike: library"
+      ]
     }
   ],
   "pending": {
-    "hash": "4c4b17fca171e262bc6feb95e815a9d75a1c6e3dbe05814c018ba39d63228b94",
+    "hash": "398caf83404d5e0e58955ffdb2185d48cadb6bc75e9e4d0011e71d15773acb95",
     "confirmed": false
   }
 }
