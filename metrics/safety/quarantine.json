@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "lastRun": 51784192214,
+  "lastRun": 51943059604,
   "events": [
     {
       "at": "2026-12-13T23:09:05.252Z",
@@ -277,10 +277,30 @@
         "publisher spike: github.com/charmbracelet",
         "publisher spike: go.opentelemetry.io/collector"
       ]
+    },
+    {
+      "at": "2026-12-26T14:55:45.613Z",
+      "run": "51943059604",
+      "event": "dropped",
+      "hash": "5e3a32ca0bf718b25e5f8feeebc6c24dce29bb1ed511a2109b375e4e4bcd2741",
+      "reasons": [
+        "publisher spike: github.com/charmbracelet",
+        "publisher spike: go.opentelemetry.io/collector"
+      ]
+    },
+    {
+      "at": "2026-12-26T14:55:45.613Z",
+      "run": "51943059604",
+      "event": "held",
+      "hash": "5e3a32ca0bf718b25e5f8feeebc6c24dce29bb1ed511a2109b375e4e4bcd2741",
+      "reasons": [
+        "publisher spike: github.com/charmbracelet",
+        "publisher spike: go.opentelemetry.io/collector"
+      ]
     }
   ],
   "pending": {
-    "hash": "15e03ab05abeb212ee60b63df790ce08f69a19a7df82dee74d3af3fe25f55aea",
+    "hash": "5e3a32ca0bf718b25e5f8feeebc6c24dce29bb1ed511a2109b375e4e4bcd2741",
     "confirmed": false
   }
 }
