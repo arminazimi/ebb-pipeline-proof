@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "lastRun": 52315535063,
+  "lastRun": 52532671647,
   "events": [
     {
       "at": "2026-12-13T23:08:51.491Z",
@@ -2448,10 +2448,22 @@
         "publisher spike: zendframework",
         "publisher spike: zfcampus"
       ]
+    },
+    {
+      "at": "2026-12-29T15:54:13.304Z",
+      "run": "52532671647",
+      "event": "dropped",
+      "reasons": [
+        "source failure"
+      ]
+    },
+    {
+      "at": "2026-12-29T15:54:13.304Z",
+      "run": "52532671647",
+      "event": "held",
+      "reasons": [
+        "source failure"
+      ]
     }
-  ],
-  "pending": {
-    "hash": "ecb16178367dba37682bb5137487e4f15db5900b8ccc0f3114856c920b71f979",
-    "confirmed": false
-  }
+  ]
 }
