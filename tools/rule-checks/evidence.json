@@ -10912,9 +10912,9 @@
     },
     {
       "url": "https://docs.aws.amazon.com/AmazonRDS/latest/AuroraPostgreSQLReleaseNotes/aurorapostgresql-release-calendar.html",
-      "at": "2026-12-09",
+      "at": "2027-01-02",
       "finalUrl": "https://docs.aws.amazon.com/AmazonRDS/latest/AuroraPostgreSQLReleaseNotes/aurorapostgresql-release-calendar.html",
-      "sha256": "3fc9b6d86e91f636a1a21eab7549cb0248e6dc6c0638f4588d849e0df4e1507c"
+      "sha256": "6245d466a7b7a4db63bcaacb10bcc52794fa2e0e46d3ad2d30f96cd2f887a41c"
     },
     {
       "url": "https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/extended-support.html",
@@ -27484,9 +27484,9 @@
     },
     {
       "url": "https://www.php.net/eol.php",
-      "at": "2026-12-09",
+      "at": "2027-01-02",
       "finalUrl": "https://www.php.net/eol.php",
-      "sha256": "fe656036fc2507a5ce52f76a68ecf690958dd30e7ae9a95c72946b91be30d91c"
+      "sha256": "9b84ee331e8b2a68b58dc2ca77f8231b117bccc107b7cc916ccdb6b8eb409bbb"
     },
     {
       "url": "https://www.php.net/releases/branches.php",
@@ -27496,9 +27496,9 @@
     },
     {
       "url": "https://www.php.net/supported-versions.php",
-      "at": "2026-12-09",
+      "at": "2027-01-02",
       "finalUrl": "https://www.php.net/supported-versions.php",
-      "sha256": "4cf0ef98d2971d9a4197a5040e2e13a2f9a10562de1a5891adb5aa398ba6cd4b"
+      "sha256": "bcc1b450489009af1732f198dd8d33438ef3f99e0eb3d5c851fbb1a08970fcf1"
     },
     {
       "url": "https://www.postgresql.org/support/versioning/",
