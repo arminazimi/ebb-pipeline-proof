@@ -11680,7 +11680,7 @@
       "ecosystem": "database",
       "purl": "pkg:generic/aws-aurora/postgresql",
       "vers": "vers:intdot/14.18",
-      "event": "scheduled-end-of-life",
+      "event": "end-of-life",
       "title": "Amazon Aurora PostgreSQL 14.18 reaches the end of standard support",
       "summary": "Amazon Aurora PostgreSQL lists 2026-12-31 as the standard support boundary for 14.18.",
       "severity": "low",
@@ -11689,15 +11689,15 @@
         {
           "title": "Amazon Aurora PostgreSQL calendar, 14.18: standard support",
           "url": "https://docs.aws.amazon.com/AmazonRDS/latest/AuroraPostgreSQLReleaseNotes/aurorapostgresql-release-calendar.html",
-          "accessedAt": "2026-12-09",
+          "accessedAt": "2027-01-02",
           "archiveUrl": "https://web.archive.org/web/20261129073710/https://docs.aws.amazon.com/AmazonRDS/latest/AuroraPostgreSQLReleaseNotes/aurorapostgresql-release-calendar.html",
           "archivedAt": "2026-11-29"
         }
       ],
       "provenance": {
         "observedAt": "2026-12-05",
-        "reviewedAt": "2026-12-09",
-        "reviewer": "ebb-gates@6",
+        "reviewedAt": "2027-01-02",
+        "reviewer": "ebb-gates@9",
         "reviewers": [
           "gemini-agent"
         ],
@@ -11707,74 +11707,74 @@
           {
             "check": "schema",
             "result": "pass",
-            "at": "2026-12-09",
-            "tool": "ebb-gates@6"
+            "at": "2027-01-02",
+            "tool": "ebb-gates@9"
           },
           {
             "check": "rule-cases",
             "result": "pass",
-            "at": "2026-12-09",
-            "tool": "ebb-gates@6"
+            "at": "2027-01-02",
+            "tool": "ebb-gates@9"
           },
           {
             "check": "source-reachable",
             "result": "pass",
-            "at": "2026-12-09",
-            "tool": "ebb-gates@6"
+            "at": "2027-01-02",
+            "tool": "ebb-gates@9"
           },
           {
             "check": "archive-verified",
             "result": "pass",
-            "at": "2026-12-09",
-            "tool": "ebb-gates@6"
+            "at": "2027-01-02",
+            "tool": "ebb-gates@9"
           },
           {
             "check": "claim-on-source",
             "result": "pass",
-            "at": "2026-12-09",
-            "tool": "ebb-gates@6"
+            "at": "2027-01-02",
+            "tool": "ebb-gates@9"
           },
           {
             "check": "purl-canonical",
             "result": "pass",
-            "at": "2026-12-09",
-            "tool": "ebb-gates@6"
+            "at": "2027-01-02",
+            "tool": "ebb-gates@9"
           },
           {
             "check": "range-sane",
             "result": "pass",
-            "at": "2026-12-09",
-            "tool": "ebb-gates@6"
+            "at": "2027-01-02",
+            "tool": "ebb-gates@9"
           },
           {
             "check": "no-conflict",
             "result": "pass",
-            "at": "2026-12-09",
-            "tool": "ebb-gates@6"
+            "at": "2027-01-02",
+            "tool": "ebb-gates@9"
           },
           {
             "check": "no-duplicate",
             "result": "pass",
-            "at": "2026-12-09",
-            "tool": "ebb-gates@6"
+            "at": "2027-01-02",
+            "tool": "ebb-gates@9"
           },
           {
             "check": "successor-valid",
             "result": "pass",
-            "at": "2026-12-09",
-            "tool": "ebb-gates@6"
+            "at": "2027-01-02",
+            "tool": "ebb-gates@9"
           },
           {
             "check": "date-on-source",
             "result": "pass",
-            "at": "2026-12-09",
-            "tool": "ebb-gates@6"
+            "at": "2027-01-02",
+            "tool": "ebb-gates@9"
           },
           {
             "check": "claim-on-source",
             "result": "pass",
-            "at": "2026-12-09",
-            "tool": "ebb-gates-authority@6"
+            "at": "2027-01-02",
+            "tool": "ebb-gates-authority@9"
           }
         ]
       },
@@ -12733,7 +12733,7 @@
       "ecosystem": "database",
       "purl": "pkg:generic/aws-aurora/postgresql",
       "vers": "vers:intdot/15.13",
-      "event": "scheduled-end-of-life",
+      "event": "end-of-life",
       "title": "Amazon Aurora PostgreSQL 15.13 reaches the end of standard support",
       "summary": "Amazon Aurora PostgreSQL lists 2026-12-31 as the standard support boundary for 15.13.",
       "severity": "low",
@@ -12742,15 +12742,15 @@
         {
           "title": "Amazon Aurora PostgreSQL calendar, 15.13: standard support",
           "url": "https://docs.aws.amazon.com/AmazonRDS/latest/AuroraPostgreSQLReleaseNotes/aurorapostgresql-release-calendar.html",
-          "accessedAt": "2026-12-09",
+          "accessedAt": "2027-01-02",
           "archiveUrl": "https://web.archive.org/web/20261129073710/https://docs.aws.amazon.com/AmazonRDS/latest/AuroraPostgreSQLReleaseNotes/aurorapostgresql-release-calendar.html",
           "archivedAt": "2026-11-29"
         }
       ],
       "provenance": {
         "observedAt": "2026-12-05",
-        "reviewedAt": "2026-12-09",
-        "reviewer": "ebb-gates@6",
+        "reviewedAt": "2027-01-02",
+        "reviewer": "ebb-gates@9",
         "reviewers": [
           "gemini-agent"
         ],
@@ -12760,74 +12760,74 @@
           {
             "check": "schema",
             "result": "pass",
-            "at": "2026-12-09",
-            "tool": "ebb-gates@6"
+            "at": "2027-01-02",
+            "tool": "ebb-gates@9"
           },
           {
             "check": "rule-cases",
             "result": "pass",
-            "at": "2026-12-09",
-            "tool": "ebb-gates@6"
+            "at": "2027-01-02",
+            "tool": "ebb-gates@9"
           },
           {
             "check": "source-reachable",
             "result": "pass",
-            "at": "2026-12-09",
-            "tool": "ebb-gates@6"
+            "at": "2027-01-02",
+            "tool": "ebb-gates@9"
           },
           {
             "check": "archive-verified",
             "result": "pass",
-            "at": "2026-12-09",
-            "tool": "ebb-gates@6"
+            "at": "2027-01-02",
+            "tool": "ebb-gates@9"
           },
           {
             "check": "claim-on-source",
             "result": "pass",
-            "at": "2026-12-09",
-            "tool": "ebb-gates@6"
+            "at": "2027-01-02",
+            "tool": "ebb-gates@9"
           },
           {
             "check": "purl-canonical",
             "result": "pass",
-            "at": "2026-12-09",
-            "tool": "ebb-gates@6"
+            "at": "2027-01-02",
+            "tool": "ebb-gates@9"
           },
           {
             "check": "range-sane",
             "result": "pass",
-            "at": "2026-12-09",
-            "tool": "ebb-gates@6"
+            "at": "2027-01-02",
+            "tool": "ebb-gates@9"
           },
           {
             "check": "no-conflict",
             "result": "pass",
-            "at": "2026-12-09",
-            "tool": "ebb-gates@6"
+            "at": "2027-01-02",
+            "tool": "ebb-gates@9"
           },
           {
             "check": "no-duplicate",
             "result": "pass",
-            "at": "2026-12-09",
-            "tool": "ebb-gates@6"
+            "at": "2027-01-02",
+            "tool": "ebb-gates@9"
           },
           {
             "check": "successor-valid",
             "result": "pass",
-            "at": "2026-12-09",
-            "tool": "ebb-gates@6"
+            "at": "2027-01-02",
+            "tool": "ebb-gates@9"
           },
           {
             "check": "date-on-source",
             "result": "pass",
-            "at": "2026-12-09",
-            "tool": "ebb-gates@6"
+            "at": "2027-01-02",
+            "tool": "ebb-gates@9"
           },
           {
             "check": "claim-on-source",
             "result": "pass",
-            "at": "2026-12-09",
-            "tool": "ebb-gates-authority@6"
+            "at": "2027-01-02",
+            "tool": "ebb-gates-authority@9"
           }
         ]
       },
@@ -14255,7 +14255,7 @@
       "ecosystem": "database",
       "purl": "pkg:generic/aws-aurora/postgresql",
       "vers": "vers:intdot/16.9",
-      "event": "scheduled-end-of-life",
+      "event": "end-of-life",
       "title": "Amazon Aurora PostgreSQL 16.9 reaches the end of standard support",
       "summary": "Amazon Aurora PostgreSQL lists 2026-12-31 as the standard support boundary for 16.9.",
       "severity": "low",
@@ -14264,15 +14264,15 @@
         {
           "title": "Amazon Aurora PostgreSQL calendar, 16.9: standard support",
           "url": "https://docs.aws.amazon.com/AmazonRDS/latest/AuroraPostgreSQLReleaseNotes/aurorapostgresql-release-calendar.html",
-          "accessedAt": "2026-12-09",
+          "accessedAt": "2027-01-02",
           "archiveUrl": "https://web.archive.org/web/20261129073710/https://docs.aws.amazon.com/AmazonRDS/latest/AuroraPostgreSQLReleaseNotes/aurorapostgresql-release-calendar.html",
           "archivedAt": "2026-11-29"
         }
       ],
       "provenance": {
         "observedAt": "2026-12-05",
-        "reviewedAt": "2026-12-09",
-        "reviewer": "ebb-gates@6",
+        "reviewedAt": "2027-01-02",
+        "reviewer": "ebb-gates@9",
         "reviewers": [
           "gemini-agent"
         ],
@@ -14282,74 +14282,74 @@
           {
             "check": "schema",
             "result": "pass",
-            "at": "2026-12-09",
-            "tool": "ebb-gates@6"
+            "at": "2027-01-02",
+            "tool": "ebb-gates@9"
           },
           {
             "check": "rule-cases",
             "result": "pass",
-            "at": "2026-12-09",
-            "tool": "ebb-gates@6"
+            "at": "2027-01-02",
+            "tool": "ebb-gates@9"
           },
           {
             "check": "source-reachable",
             "result": "pass",
-            "at": "2026-12-09",
-            "tool": "ebb-gates@6"
+            "at": "2027-01-02",
+            "tool": "ebb-gates@9"
           },
           {
             "check": "archive-verified",
             "result": "pass",
-            "at": "2026-12-09",
-            "tool": "ebb-gates@6"
+            "at": "2027-01-02",
+            "tool": "ebb-gates@9"
           },
           {
             "check": "claim-on-source",
             "result": "pass",
-            "at": "2026-12-09",
-            "tool": "ebb-gates@6"
+            "at": "2027-01-02",
+            "tool": "ebb-gates@9"
           },
           {
             "check": "purl-canonical",
             "result": "pass",
-            "at": "2026-12-09",
-            "tool": "ebb-gates@6"
+            "at": "2027-01-02",
+            "tool": "ebb-gates@9"
           },
           {
             "check": "range-sane",
             "result": "pass",
-            "at": "2026-12-09",
-            "tool": "ebb-gates@6"
+            "at": "2027-01-02",
+            "tool": "ebb-gates@9"
           },
           {
             "check": "no-conflict",
             "result": "pass",
-            "at": "2026-12-09",
-            "tool": "ebb-gates@6"
+            "at": "2027-01-02",
+            "tool": "ebb-gates@9"
           },
           {
             "check": "no-duplicate",
             "result": "pass",
-            "at": "2026-12-09",
-            "tool": "ebb-gates@6"
+            "at": "2027-01-02",
+            "tool": "ebb-gates@9"
           },
           {
             "check": "successor-valid",
             "result": "pass",
-            "at": "2026-12-09",
-            "tool": "ebb-gates@6"
+            "at": "2027-01-02",
+            "tool": "ebb-gates@9"
           },
           {
             "check": "date-on-source",
             "result": "pass",
-            "at": "2026-12-09",
-            "tool": "ebb-gates@6"
+            "at": "2027-01-02",
+            "tool": "ebb-gates@9"
           },
           {
             "check": "claim-on-source",
             "result": "pass",
-            "at": "2026-12-09",
-            "tool": "ebb-gates-authority@6"
+            "at": "2027-01-02",
+            "tool": "ebb-gates-authority@9"
           }
         ]
       },
@@ -14841,7 +14841,7 @@
       "ecosystem": "database",
       "purl": "pkg:generic/aws-aurora/postgresql",
       "vers": "vers:intdot/17.5",
-      "event": "scheduled-end-of-life",
+      "event": "end-of-life",
       "title": "Amazon Aurora PostgreSQL 17.5 reaches the end of standard support",
       "summary": "Amazon Aurora PostgreSQL lists 2026-12-31 as the standard support boundary for 17.5.",
       "severity": "low",
@@ -14850,15 +14850,15 @@
         {
           "title": "Amazon Aurora PostgreSQL calendar, 17.5: standard support",
           "url": "https://docs.aws.amazon.com/AmazonRDS/latest/AuroraPostgreSQLReleaseNotes/aurorapostgresql-release-calendar.html",
-          "accessedAt": "2026-12-09",
+          "accessedAt": "2027-01-02",
           "archiveUrl": "https://web.archive.org/web/20261129073710/https://docs.aws.amazon.com/AmazonRDS/latest/AuroraPostgreSQLReleaseNotes/aurorapostgresql-release-calendar.html",
           "archivedAt": "2026-11-29"
         }
       ],
       "provenance": {
         "observedAt": "2026-12-05",
-        "reviewedAt": "2026-12-09",
-        "reviewer": "ebb-gates@6",
+        "reviewedAt": "2027-01-02",
+        "reviewer": "ebb-gates@9",
         "reviewers": [
           "gemini-agent"
         ],
@@ -14868,74 +14868,74 @@
           {
             "check": "schema",
             "result": "pass",
-            "at": "2026-12-09",
-            "tool": "ebb-gates@6"
+            "at": "2027-01-02",
+            "tool": "ebb-gates@9"
           },
           {
             "check": "rule-cases",
             "result": "pass",
-            "at": "2026-12-09",
-            "tool": "ebb-gates@6"
+            "at": "2027-01-02",
+            "tool": "ebb-gates@9"
           },
           {
             "check": "source-reachable",
             "result": "pass",
-            "at": "2026-12-09",
-            "tool": "ebb-gates@6"
+            "at": "2027-01-02",
+            "tool": "ebb-gates@9"
           },
           {
             "check": "archive-verified",
             "result": "pass",
-            "at": "2026-12-09",
-            "tool": "ebb-gates@6"
+            "at": "2027-01-02",
+            "tool": "ebb-gates@9"
           },
           {
             "check": "claim-on-source",
             "result": "pass",
-            "at": "2026-12-09",
-            "tool": "ebb-gates@6"
+            "at": "2027-01-02",
+            "tool": "ebb-gates@9"
           },
           {
             "check": "purl-canonical",
             "result": "pass",
-            "at": "2026-12-09",
-            "tool": "ebb-gates@6"
+            "at": "2027-01-02",
+            "tool": "ebb-gates@9"
           },
           {
             "check": "range-sane",
             "result": "pass",
-            "at": "2026-12-09",
-            "tool": "ebb-gates@6"
+            "at": "2027-01-02",
+            "tool": "ebb-gates@9"
           },
           {
             "check": "no-conflict",
             "result": "pass",
-            "at": "2026-12-09",
-            "tool": "ebb-gates@6"
+            "at": "2027-01-02",
+            "tool": "ebb-gates@9"
           },
           {
             "check": "no-duplicate",
             "result": "pass",
-            "at": "2026-12-09",
-            "tool": "ebb-gates@6"
+            "at": "2027-01-02",
+            "tool": "ebb-gates@9"
           },
           {
             "check": "successor-valid",
             "result": "pass",
-            "at": "2026-12-09",
-            "tool": "ebb-gates@6"
+            "at": "2027-01-02",
+            "tool": "ebb-gates@9"
           },
           {
             "check": "date-on-source",
             "result": "pass",
-            "at": "2026-12-09",
-            "tool": "ebb-gates@6"
+            "at": "2027-01-02",
+            "tool": "ebb-gates@9"
           },
           {
             "check": "claim-on-source",
             "result": "pass",
-            "at": "2026-12-09",
-            "tool": "ebb-gates-authority@6"
+            "at": "2027-01-02",
+            "tool": "ebb-gates-authority@9"
           }
         ]
       },

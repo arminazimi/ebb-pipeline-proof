@@ -165,7 +165,7 @@
       "ecosystem": "php",
       "purl": "pkg:generic/php",
       "vers": "vers:semver/>=8.2.0|<8.3.0",
-      "event": "scheduled-end-of-life",
+      "event": "end-of-life",
       "title": "PHP 8.2 reaches end of security support on 2026-12-31",
       "summary": "The PHP supported versions table schedules the end of security support for PHP 8.2 on 2026-12-31. After that date the branch is end-of-life and receives no further fixes from the PHP project.",
       "severity": "low",
@@ -184,22 +184,22 @@
         {
           "title": "PHP supported versions",
           "url": "https://www.php.net/supported-versions.php",
-          "accessedAt": "2026-12-09",
+          "accessedAt": "2027-01-02",
           "archiveUrl": "https://web.archive.org/web/20261129003651/https://www.php.net/supported-versions.php",
           "archivedAt": "2026-11-29"
         },
         {
           "title": "PHP unsupported branches",
           "url": "https://www.php.net/eol.php",
-          "accessedAt": "2026-12-09",
+          "accessedAt": "2027-01-02",
           "archiveUrl": "https://web.archive.org/web/20261129093837/https://www.php.net/eol.php",
           "archivedAt": "2026-11-29"
         }
       ],
       "provenance": {
         "observedAt": "2026-11-15",
-        "reviewedAt": "2026-12-09",
-        "reviewer": "ebb-gates@6",
+        "reviewedAt": "2027-01-02",
+        "reviewer": "ebb-gates@9",
         "method": "manual",
         "reviewers": [
           "codex-agent"
@@ -208,74 +208,74 @@
           {
             "check": "schema",
             "result": "pass",
-            "at": "2026-12-09",
-            "tool": "ebb-gates@6"
+            "at": "2027-01-02",
+            "tool": "ebb-gates@9"
           },
           {
             "check": "rule-cases",
             "result": "pass",
-            "at": "2026-12-09",
-            "tool": "ebb-gates@6"
+            "at": "2027-01-02",
+            "tool": "ebb-gates@9"
           },
           {
             "check": "source-reachable",
             "result": "pass",
-            "at": "2026-12-09",
-            "tool": "ebb-gates@6"
+            "at": "2027-01-02",
+            "tool": "ebb-gates@9"
           },
           {
             "check": "archive-verified",
             "result": "pass",
-            "at": "2026-12-09",
-            "tool": "ebb-gates@6"
+            "at": "2027-01-02",
+            "tool": "ebb-gates@9"
           },
           {
             "check": "claim-on-source",
             "result": "pass",
-            "at": "2026-12-09",
-            "tool": "ebb-gates@6"
+            "at": "2027-01-02",
+            "tool": "ebb-gates@9"
           },
           {
             "check": "purl-canonical",
             "result": "pass",
-            "at": "2026-12-09",
-            "tool": "ebb-gates@6"
+            "at": "2027-01-02",
+            "tool": "ebb-gates@9"
           },
           {
             "check": "range-sane",
             "result": "pass",
-            "at": "2026-12-09",
-            "tool": "ebb-gates@6"
+            "at": "2027-01-02",
+            "tool": "ebb-gates@9"
           },
           {
             "check": "no-conflict",
             "result": "pass",
-            "at": "2026-12-09",
-            "tool": "ebb-gates@6"
+            "at": "2027-01-02",
+            "tool": "ebb-gates@9"
           },
           {
             "check": "no-duplicate",
             "result": "pass",
-            "at": "2026-12-09",
-            "tool": "ebb-gates@6"
+            "at": "2027-01-02",
+            "tool": "ebb-gates@9"
           },
           {
             "check": "successor-valid",
             "result": "pass",
-            "at": "2026-12-09",
-            "tool": "ebb-gates@6"
+            "at": "2027-01-02",
+            "tool": "ebb-gates@9"
           },
           {
             "check": "date-on-source",
             "result": "pass",
-            "at": "2026-12-09",
-            "tool": "ebb-gates@6"
+            "at": "2027-01-02",
+            "tool": "ebb-gates@9"
           },
           {
             "check": "claim-on-source",
             "result": "pass",
-            "at": "2026-12-09",
-            "tool": "ebb-gates-authority@6"
+            "at": "2027-01-02",
+            "tool": "ebb-gates-authority@9"
           }
         ]
       },
